@@ -16,3 +16,6 @@ Se usa para publicar las modificaciones en el repositorio
 # Git pull
 
 Se usa para bajar las nuevas modificaciones de otras personas (actualizar el repositorio clonado en nuestra maquina)
+
+
+![img01](https://github.com/paxasaval/p-algoritmos-182/blob/master/images/img01.PNG)
