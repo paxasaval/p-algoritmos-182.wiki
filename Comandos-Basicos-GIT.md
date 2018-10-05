@@ -1,11 +1,11 @@
 # Git Clone 
 Se usa para clonar un repositorio
-(dirección del repositorio https://....)
+-(dirección del repositorio https://....)
 # Git add
-Se usa para agregar nuevos archivos(no modinifaciones)
 - ( .)para agregar todos los archivos que no existen
+Se usa para agregar nuevos archivos(no modificaciones)
 # Git commit -a -m
-("mensaje")
+-("mensaje")
 Se usa para agregar modificaciones a un archivo
 # Git push
 Se usa para publicar las modificaciones en el repositorio
